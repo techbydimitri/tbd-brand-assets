@@ -6,8 +6,10 @@ profiles, directories and anywhere else that asks for an image URL.
 **This repository is public.** Everything here is world-readable. Internal material —
 the brand guide, client work, pricing — does not belong in it.
 
-Artwork is unmodified. Files under `logo/` are the supplied logos with transparent
-canvas padding trimmed; nothing inside the artwork was redrawn, recolored or re-spaced.
+Files under `logo/` are the supplied logos with transparent canvas padding trimmed.
+The **symbol has never been redrawn, recolored or re-spaced** and is byte-identical to
+the original artwork. The **lettering** was recolored once, on 2026-11-27, to bring it
+onto the brand's documented values — see "Colors" below.
 
 ## Which file to use
 
@@ -17,9 +19,36 @@ canvas padding trimmed; nothing inside the artwork was redrawn, recolored or re-
 | Logo, 320px wide or more | `logo/tbd-lockup-horizontal-navy.png` |
 | Logo on a dark background | `logo/tbd-lockup-horizontal-white.png` |
 | Tall or square slot | `logo/tbd-lockup-stacked-navy.png` |
+| Tall or square slot, on a dark background | `logo/tbd-lockup-stacked-white.png` |
 | Avatar, app icon, favicon | `logo/tbd-badge-circle.png` |
 | Profile photo | `headshot/dimitri-petit-frere.png` |
 | Profile photo, pre-rounded | `headshot/dimitri-petit-frere-circle.png` |
+
+### Which lettering
+
+The lettering follows the background, and this is a contrast requirement rather
+than a preference: the white lettering is invisible on a light background, and
+the navy lettering is 1.6:1 on a dark one. The symbol (`tbd-mark-color.png`) and
+the badge (`tbd-badge-circle.png`) are full color and correct on either.
+
+The symbol's inner separator is a knockout — it is transparent and shows whatever
+sits behind it. That is intended; do not fill it.
+
+## Colors
+
+| Element | Value |
+|---|---|
+| Lettering on a light background | **#0a2540** — Wordmark Navy |
+| Lettering on a dark background | **#f7fefe** — Clean Room |
+| Symbol | Deep Slate #005079, Ignition Red #fc5437, Solar Flare #fc8b34, with a diagonal shade |
+
+Wordmark Navy is the brand's eighth color, documented 2026-11-27. It belongs to
+the logo artwork alone and is not a text, surface or action color.
+
+Corrected on 2026-11-27: the lettering had carried **#092342** in the 2000px
+files and **#0a2540** in the 1200px ones, and the reversed lettering **#f6f9fc**
+rather than Clean Room. Both were standardized. File names and pixel dimensions
+are unchanged, so existing links keep working.
 
 ### Minimum size
 
@@ -59,5 +88,7 @@ on every outgoing email, say.
 ## Root files
 
 `Black Horizontal.png`, `White Horizontal.png`, `Black Sqaure.png`, `White Sqaure.png`
-are the original 2026-04-04 uploads. They are kept at their original paths because
-existing links may point at them. New work should use `logo/`.
+are the original 2026-04-04 uploads, kept at their original paths because existing
+links may point at them. They carry the same 2026-11-27 lettering correction as
+everything else, so a link to one of them does not serve stale artwork. New work
+should still use `logo/`.
