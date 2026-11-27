@@ -15,7 +15,7 @@ onto the brand's documented values — see "Colors" below.
 
 | Need | File |
 |---|---|
-| Logo, small (under 320px wide) | `logo/tbd-mark-color.png` |
+| Logo, too small for the tagline to read | `logo/tbd-mark-color.png` (the emblem) |
 | Logo, 320px wide or more | `logo/tbd-lockup-horizontal-navy.png` |
 | Logo on a dark background | `logo/tbd-lockup-horizontal-white.png` |
 | Tall or square slot | `logo/tbd-lockup-stacked-navy.png` |
@@ -52,11 +52,17 @@ are unchanged, so existing links keep working.
 
 ### Minimum size
 
-The horizontal and stacked lockups carry the "Every Business Needs a Hero" tagline, set
-at roughly 1/40th of the artwork width. Below about **320px of displayed width** the
-tagline stops being readable and the lockup fails the brand guide's minimum-size check.
-Use `tbd-mark-color.png` instead at smaller sizes — the wordmark is usually already
-present as live text next to it.
+Brand Guide v4.0 §04 sets the floor: a full lockup is at least **90px wide on screen**
+and **25mm wide in print**, and "use the emblem alone if the lockup cannot remain
+legible."
+
+That legibility clause is the one that bites. The lockups carry the "Every Business
+Needs a Hero" tagline at roughly 1/40th of the artwork width, so it stops being readable
+at around **320px** — well above the stated floor. Use `tbd-mark-color.png` (the emblem)
+below that; the wordmark is usually already present as live text next to it.
+
+For favicon and app-icon contexts the guide calls for the emblem alone, centered in a
+square field, previewed at 16, 32 and 48px.
 
 ## `signature/`
 
