@@ -1,5 +1,8 @@
 # Tech by Dimitri — brand assets
 
+Current standard: **Brand Guide v4.0**. Last checked against the master logo kit on
+2026-12-19.
+
 Public, hotlinkable copies of the TbD logo and Dimitri's headshot, for email signatures,
 profiles, directories and anywhere else that asks for an image URL.
 
@@ -20,7 +23,11 @@ onto the brand's documented values — see "Colors" below.
 | Logo on a dark background | `logo/tbd-lockup-horizontal-white.png` |
 | Tall or square slot | `logo/tbd-lockup-stacked-navy.png` |
 | Tall or square slot, on a dark background | `logo/tbd-lockup-stacked-white.png` |
-| Avatar, app icon, favicon | `logo/tbd-badge-circle.png` |
+| Avatar or profile picture | `logo/tbd-badge-circle.png` |
+| App icon | `app-icon/tbd-app-icon-1024.png` or `app-icon/tbd-app-icon-512.png` |
+| Favicon | `logo/tbd-mark-color.png` (the emblem), centered in a square |
+| Print, signs, banners, anything large | `vector/` (SVG, sharp at any size) |
+| Embroidery, stamps, engraving, one-ink print | `one-color/` |
 | Profile photo | `headshot/dimitri-petit-frere.png` |
 | Profile photo, pre-rounded | `headshot/dimitri-petit-frere-circle.png` |
 
@@ -40,7 +47,12 @@ sits behind it. That is intended; do not fill it.
 |---|---|
 | Lettering on a light background | **#0a2540** — Wordmark Navy |
 | Lettering on a dark background | **#f7fefe** — Clean Room |
-| Symbol | Deep Slate #005079, Ignition Red #fc5437, Solar Flare #fc8b34, with a diagonal shade |
+| Emblem | #005079, #f85139, #fa6542, #fa8c3b, #032e52 |
+
+The emblem is flat artwork in five colors. #005079 is Deep Slate exactly. The reds and
+the orange sit a few units off the palette's Ignition Red (#fc5437) and Solar Flare
+(#fc8b34), and that is intended: leave the logo as it is, and use the palette values for
+everything that is not the logo.
 
 Wordmark Navy is the brand's eighth color, documented 2026-11-27. It belongs to
 the logo artwork alone and is not a text, surface or action color.
@@ -63,6 +75,43 @@ below that; the wordmark is usually already present as live text next to it.
 
 For favicon and app-icon contexts the guide calls for the emblem alone, centered in a
 square field, previewed at 16, 32 and 48px.
+
+### Clear space
+
+At least half the emblem's height on every side. The `logo/` and `vector/` files are
+trimmed to the artwork, so add this space yourself.
+
+### Never
+
+Stretch, recolor, rotate, outline, crop or add effects to the logo, and never type
+"Tech by Dimitri" in a font as a replacement for it.
+
+## `vector/`
+
+Full-color outlines with no embedded images. Each one matches the proportions of its PNG
+in `logo/`.
+
+| File | Background |
+|---|---|
+| `vector/tbd-emblem-color.svg` | light or dark |
+| `vector/tbd-lockup-horizontal-navy.svg` | light |
+| `vector/tbd-lockup-horizontal-white.svg` | dark |
+| `vector/tbd-lockup-stacked-navy.svg` | light |
+| `vector/tbd-lockup-stacked-white.svg` | dark |
+
+## `one-color/`
+
+The logo in a single ink. Ask the supplier for a proof at the real size before
+production, and check that the gap inside the emblem stays open.
+
+- The three SVG files use `currentColor`, so they take the text color when placed inline
+  in a page. Linked as an image they show as black.
+- `one-color/png/` has ready-made versions: `-black` (Deep Space #101820) for light
+  backgrounds and `-white` (Clean Room #f7fefe) for dark ones.
+
+## `app-icon/`
+
+The emblem on a dark rounded square, at 1024 and 512 pixels.
 
 ## `signature/`
 
